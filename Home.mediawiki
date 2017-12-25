@@ -15,6 +15,7 @@ AI文件: https://github.com/screen-tiger/manyoudesgin   下面manyou.ai，可�
 
 网站后台图片
 *[[https://github.com/screen-tiger/manyoudesgin/blob/master/adminlogin.png]]
+**需要一个图标
 *[[https://github.com/screen-tiger/manyoudesgin/blob/master/admininside.png]]
 
 
