@@ -1,5 +1,7 @@
 AI文件: https://github.com/screen-tiger/manyoudesgin   下面manyou.ai，可直接下载
 
+关于商标： "慢友", 是做慢性病服务的， 网站是manyou100
+
 需要做成的图标：
 # 微信小程序的图标  144x144
 # Windows 应用程序 16x16, 32x32,48x48,256x256
@@ -8,8 +10,16 @@ AI文件: https://github.com/screen-tiger/manyoudesgin   下面manyou.ai，可�
 # Windows应用程序登陆界面加上图。配合里面的风格（需要使用上面的Windows应用程序对应的图标）
 #* 现在的样子 
 #*[[https://github.com/screen-tiger/manyoudesgin/blob/master/manyou.png]]
-#*里面的风格
-#*https://github.com/screen-tiger/manyoudesgin/blob/master/manyouclient.png
+#*里面的风格,上面的登录节目简单设计成和里面对风格对应，并且需要一个图。 
+#* [[https://github.com/screen-tiger/manyoudesgin/blob/master/manyouclient.png]]
+
+网站后台图片
+*[[https://github.com/screen-tiger/manyoudesgin/blob/master/adminlogin.png]]
+*[[https://github.com/screen-tiger/manyoudesgin/blob/master/admininside.png]]
+
+
+
+
 
 
 
