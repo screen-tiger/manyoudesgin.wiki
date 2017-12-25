@@ -1,0 +1,17 @@
+AI文件: https://github.com/screen-tiger/manyoudesgin   下面manyou.ai，可直接下载
+
+需要做成的图标：
+# 微信小程序的图标  144x144
+# Windows 应用程序 16x16, 32x32,48x48,256x256
+# 微信登陆界面：
+#*
+# Windows应用程序登陆界面的设计
+#*
+
+
+
+
+
+
+
+
